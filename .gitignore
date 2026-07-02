@@ -1,0 +1,20 @@
+# Python virtual environment
+venv/
+
+# YOLO model files (large binaries)
+*.pt
+
+# Video files
+*.avi
+*.mp4
+*.mov
+
+# Image files (optional — remove if you want to track images)
+# *.jpg
+# *.jpeg
+# *.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
